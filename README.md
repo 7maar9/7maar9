@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi there, I'm Maar 👋
 
-<!--
-**7maar9/7maar9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Web Developer | Self-Taught | AI-Assisted Programmer**
 
-Here are some ideas to get you started:
+I am currently learning web development from scratch, focusing on building real-world projects step by step. I actively use AI tools to accelerate my learning, debug code, and explore best practices while mastering the fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Currently Learning & Using
+* **Frontend:** HTML5, CSS3, JavaScript
+* **Tools:** Git, GitHub, VS Code
+* **Workflow:** AI-Assisted Coding & Debugging
+
+---
+
+### 🚀 Goals for Now
+* Build a solid foundation in responsive web design and JavaScript.
+* Create and deploy my first few mini-projects to GitHub Pages.
+* Understand the logic behind every line of code I write (or generate!).
+
+---
+
+### 📫 Connect with Me
+* **GitHub:** [@7maar9](https://github.com/7maar9)
