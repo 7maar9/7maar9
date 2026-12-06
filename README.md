@@ -1,41 +1,65 @@
+<!-- Typing Banner -->
 <div align="center">
-<!-- Animasi Teks Menaip (Typing SVG) -->
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hai%2C+Saya+Maar!+%F0%9F%91%8B;Beginner+Web+Developer+%F0%9F%92%BB;Dalam+Perjalanan+Ke+Full-Stack+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=7maar9&label=Pelawat+Profil&color=0e75b6&style=flat-square" alt="7maar9" />
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Maar!;Aspiring+Full-Stack+Developer;Building+the+web+from+Malaysia+%F0%9F%87%B2%F0%9F%87%BE" alt="Typing SVG" />
 </div>
-👨‍💻 Tentang Saya (About Me)
-￼ 👋 Nama: Maar
-￼ 🇲🇾 Lokasi: Malaysia
-￼ 🌱 Status Semasa: Beginner Web Developer (Fasa Pembelajaran)
-￼ 🎯 Matlamat: Full-Stack Developer
-💻 Bahasa & Teknologi Yang Sedang Dipelajari
+
+<br/>
+
+## 👨‍💻 About Me
+
+- 🔭 **Current Focus:** Beginner Web Developer (Currently in the learning phase)
+- 🎯 **Goal:** Becoming a Full-Stack Developer
+- 🌍 **Location:** Malaysia 🇲🇾
+- ⚡ **Fun Fact:** Combining coding fundamentals with modern AI tools to learn faster and build cooler stuff.
+
+<br/>
+
+## 🛠️ Languages & Tech Stack Currently Learning
+
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="Tech Stack" />
 </p>
-🤖 AI Tools Yang Saya Gunakan
+
+<br/>
+
+## 🤖 AI Tools I Use
+
 <p align="left">
-<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <a href="https://gemini.google.com/">
+    <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  </a>
+  <a href="https://chat.openai.com/">
+    <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  </a>
+  <a href="https://claude.ai/">
+    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  </a>
 </p>
-📫 Cara Hubungi Saya (How to Reach Me)
+
+<br/>
+
+## 🤝 How to Reach Me
+
 <p align="left">
-<a href="https://discord.com/users/1298557133415125003" target="_blank">
-<img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
-<a href="https://github.com/7maar9" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+  <a href="https://discord.com/users/1298557133415125003" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://github.com/7maar9" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
-📊 Statistik GitHub Saya
+
+<br/>
+
+## 📊 GitHub Statistics
+
 <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=7maar9&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Maar GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7maar9&layout=compact&theme=tokyonight" alt="Top Languages" />
-</div>
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=7maar9&theme=tokyonight" alt="GitHub Streak" />
+  <!-- GitHub Streak Stats -->
+  <img src="https://streak-stats.demolab.com?user=7maar9&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br/><br/>
+  <!-- Profile Summary Cards (More stable than standard stats) -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=7maar9&theme=tokyonight" alt="Profile Details" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7maar9&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=7maar9&theme=tokyonight" alt="GitHub Stats" />
 </div>
