@@ -1,6 +1,6 @@
 <!-- Banner Penuh dengan Kesan Pudar & Tulisan di Atas -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/7maar9/7maar9/main/banner.svg" width="100%" alt="Maar Banner" />
+  <img src="https://raw.githubusercontent.com/7maar9/7maar9/main/C0460097-6EC1-4BF9-941A-DB28C7CBCBC2.gif" width="100%" alt="Maar Banner" />
 </div>
 
 <br/>
