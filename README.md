@@ -1,9 +1,7 @@
 <!-- Banner Penuh dengan Kesan Pudar & Tulisan di Atas -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/7maar9/7maar9/main/C0460097-6EC1-4BF9-941A-DB28C7CBCBC2.gif" width="100%" alt="Maar Banner" />
-   height="100%"
-  alt="Maar Banner"
-  style="display:block; border-radius:15px;"
+  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Maar!;Aspiring+Full-Stack+Developer;Building+the+web+from+Malaysia+%F0%9F%87%B2%F0%9F%87%BE" alt="Typing SVG" />
 </div>
 
