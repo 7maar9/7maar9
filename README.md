@@ -1,6 +1,9 @@
-<!-- Typing Banner -->
+<!-- Banner GIF Matriks -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Maar!;Aspiring+Full-Stack+Developer;Building+the+web+from+Malaysia+%F0%9F%87%B2%F0%9F%87%BE" alt="Typing SVG" />
+  <img src="https://raw.githubusercontent.com/7maar9/7maar9/main/banner.gif" width="100%" height="220" style="object-fit: cover;" alt="Matrix Banner" />
+  <br/><br/>
+  <!-- Typing Banner -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Maar!;Aspiring+Full-Stack+Developer;Building+the+web+from+Malaysia+%F0%9F%87%B2%F0%9F%87%BE" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -54,12 +57,10 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <!-- GitHub Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=7maar9&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=7maar9&theme=matrix&hide_border=true" alt="GitHub Streak" />
   <br/><br/>
-  <!-- Profile Summary Cards (More stable than standard stats) -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=7maar9&theme=tokyonight" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=7maar9&theme=radical" alt="Profile Details" />
   <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7maar9&theme=tokyonight" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=7maar9&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7maar9&theme=radical" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=7maar9&theme=radical" alt="GitHub Stats" />
 </div>
