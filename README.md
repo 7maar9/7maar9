@@ -1,9 +1,15 @@
-<!-- Banner GIF Matriks -->
+<!-- Banner Penuh dengan Tulisan di Atas -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/7maar9/7maar9/main/C0460097-6EC1-4BF9-941A-DB28C7CBCBC2.gif" width="100%" height="220" style="object-fit: cover;" alt="Matrix Banner" />
-  <br/><br/>
-  <!-- Typing Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Maar!;Aspiring+Full-Stack+Developer;Building+the+web+from+Malaysia+%F0%9F%87%B2%F0%9F%87%BE" alt="Typing SVG" />
+  <table width="100%" style="border: none; background-color: transparent;">
+    <tr>
+      <td align="center" background="https://raw.githubusercontent.com/7maar9/7maar9/main/C0460097-6EC1-4BF9-941A-DB28C7CBCBC2.gif" style="background-size: cover; background-position: center; border-radius: 12px; padding: 50px 20px;">
+        
+        <!-- Tulisan Menaip (Pop up / Typing) di atas banner -->
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Maar!;Aspiring+Full-Stack+Developer;Building+the+web+from+Malaysia+%F0%9F%87%B2%F0%9F%87%BE" alt="Typing SVG" />
+        
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
