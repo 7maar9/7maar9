@@ -1,24 +1,22 @@
-### Hi there, I'm Maar 👋
+<h1 align="center">Hi 👋, I'm Maar</h1>
+<h3 align="center">A Beginner Web developer from Malaysia</h3>
 
-**Aspiring Web Developer | Self-Taught | AI-Assisted Programmer**
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=7maar9&label=Profile%20views&color=0e75b6&style=flat" alt="7maar9" /> </p>
 
-I am currently learning web development from scratch, focusing on building real-world projects step by step. I actively use AI tools to accelerate my learning, debug code, and explore best practices while mastering the fundamentals.
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=7maar9" alt="7maar9" /></a> </p>
 
----
+- 🌱 I’m currently learning **html,css, and javascript**
 
-### 🛠️ Currently Learning & Using
-* **Frontend:** HTML5, CSS3, JavaScript
-* **Tools:** Git, GitHub, VS Code
-* **Workflow:** AI-Assisted Coding & Debugging
+- 📫 How to reach me **Discord:79maar**
 
----
+- ⚡ Fun fact **I don’t know😂**
 
-### 🚀 Goals for Now
-* Build a solid foundation in responsive web design and JavaScript.
-* Create and deploy my first few mini-projects to GitHub Pages.
-* Understand the logic behind every line of code I write (or generate!).
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://discord.gg/79maar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="79maar" height="30" width="40" /></a>
+</p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
 
-### 📫 Connect with Me
-* **GitHub:** [@7maar9](https://github.com/7maar9)
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=7maar9&" alt="7maar9" /></p>
